@@ -44,16 +44,14 @@ npm run dev
 
 ## MVP Roadmap
 
-- [ ] **Faza 1:** Auth + Profil (1-2 həftə)
-- [ ] **Faza 2:** İnventar + Listing + Foto upload (2 həftə)
-- [ ] **Faza 3:** Discovery + Search (1 həftə)
-- [ ] **Faza 4:** Təkliflər (2 həftə)
-- [ ] **Faza 5:** Match + Chat (2 həftə)
-- [ ] **Faza 6:** Rating + Safety + Admin (1 həftə)
-- [ ] **Faza 7:** Bildirişlər (1 həftə)
-- [ ] **Faza 8:** Polish + Deploy (1 həftə)
-
-**Cəmi MVP müddəti:** ~10-11 həftə (2.5-3 ay)
+- [ ] **Faza 1:** Auth + Profil
+- [ ] **Faza 2:** İnventar + Listing + Foto upload
+- [ ] **Faza 3:** Discovery + Search
+- [ ] **Faza 4:** Təkliflər
+- [ ] **Faza 5:** Match + Chat
+- [ ] **Faza 6:** Rating + Safety + Admin
+- [ ] **Faza 7:** Bildirişlər
+- [ ] **Faza 8:** Polish + Deploy
 
 ## Lisenziya
 

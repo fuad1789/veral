@@ -136,18 +136,18 @@ Profil reytinqləri yenilənir
 
 ## Roadmap
 
-### MVP (10-11 həftə, 2.5-3 ay)
+### MVP
 
-| Faza | İş | Müddət |
-|------|-----|--------|
-| 1 | Auth + Profil | 1-2 həftə |
-| 2 | İnventar + Listing + Foto upload | 2 həftə |
-| 3 | Discovery + Search | 1 həftə |
-| 4 | Təkliflər | 2 həftə |
-| 5 | Match + Chat | 2 həftə |
-| 6 | Reytinq + Safety + Admin | 1 həftə |
-| 7 | Bildirişlər | 1 həftə |
-| 8 | Polish + Deploy | 1 həftə |
+| Faza | İş |
+|------|-----|
+| 1 | Auth + Profil |
+| 2 | İnventar + Listing + Foto upload |
+| 3 | Discovery + Search |
+| 4 | Təkliflər |
+| 5 | Match + Chat |
+| 6 | Reytinq + Safety + Admin |
+| 7 | Bildirişlər |
+| 8 | Polish + Deploy |
 
 ### V2 (MVP-dən sonra)
 - Tinder-vari swipe match (auto-match modeli)
@@ -167,7 +167,7 @@ Profil reytinqləri yenilənir
 
 ---
 
-## Uğur metrikaları (3 ay sonra)
+## Uğur metrikaları
 
 - **Aktiv istifadəçilər:** 500-1000 MAU
 - **Aktiv listing-lər:** 300+
