@@ -30,7 +30,7 @@
 
 ## Sənədlər
 
-- 📄 [Dizayn sənədi (2026-05-09)](docs/superpowers/specs/2026-05-09-veral-barter-marketplace-design.md)
+- 📄 [Layihə sənədi](docs/project.md)
 
 ## Lokal qurulum
 
